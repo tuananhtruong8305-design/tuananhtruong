@@ -1,0 +1,72 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.fashion-navbar {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+body[data-theme='dark'] .fashion-navbar {
+  background: rgba(26, 32, 44, 0.88);
+}
+
+.brand-logo {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.user-chip {
+  font-size: 0.9rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  border: 1px solid var(--chip-border);
+}
+
+.panel-box {
+  border-radius: 18px;
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.05);
+}
+
+.product-card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.12) !important;
+}
+
+.product-image {
+  height: 220px;
+  object-fit: cover;
+}
+
+.cart-table-wrap {
+  overflow-x: auto;
+}
+
+.about-banner {
+  border-radius: 18px;
+  background: linear-gradient(155deg, #ffecd8, #f7d8e4);
+  color: #4d322a;
+  border: 1px solid rgba(130, 92, 65, 0.2);
+}
+
+.about-banner ul {
+  margin-top: 14px;
+  padding-left: 1rem;
+}
+
+@media (max-width: 767px) {
+  .product-image {
+    height: 200px;
+  }
+}
